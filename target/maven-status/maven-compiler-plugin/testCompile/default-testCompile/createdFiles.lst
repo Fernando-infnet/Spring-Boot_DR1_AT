@@ -1,0 +1,3 @@
+com/example/clinica/service/PacienteServiceTest.class
+com/example/clinica/service/MedicoServiceTest.class
+com/example/clinica/controller/PacienteControllerIntegrationTest.class
